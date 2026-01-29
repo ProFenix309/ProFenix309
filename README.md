@@ -1,16 +1,15 @@
-## Hi there 👋
+## 🎮 Hola, soy ProFenix
 
-<!--
-**ProFenix309/ProFenix309** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador de juegos con Unity y C#.  
+Me enfoco en mecánicas 3D, aventuras pixel art y sistemas jugables.
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologías
+- Unity
+- C#
+- Blender
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Proyectos
+- 🎯 Pixel Adventure – juego de acción 2D en Unity
+- 🐦 Flappy Bird – prototipo de juego
+
+📫 Contacto: linkedin.com/in/tu-perfil
